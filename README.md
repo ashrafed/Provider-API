@@ -43,7 +43,7 @@ TODO: add 1-2 sentences about what the Provider API does (for example: manages p
 
 Screenshot of the structure as it appears in the IDE:
 
-![Project structure](docs/project-structure.png)
+> Project structure
 
 TODO: replace the tree below with your real folders (you can generate it with `tree /F` on Windows).
 
