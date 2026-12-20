@@ -26,8 +26,6 @@ This project automates the testing of the **Provider API**. It is a pure API tes
 - **Readable:** tests describe business scenarios, while the request details are hidden in the object layer.
 - **Reportable:** every request and response is attached to a detailed Allure report.
 
-TODO: add 1-2 sentences about what the Provider API does (for example: manages providers, services, bookings...).
-
 ## Tech Stack
 
 | Tool | Purpose |
@@ -39,13 +37,8 @@ TODO: add 1-2 sentences about what the Provider API does (for example: manages p
 | Allure Report | Test reporting |
 | TODO: JSON schema validation / data files | Add only what you really use |
 
-# Project Structure
-
-Screenshot of the structure as it appears in the IDE:
 
 > Project structure
-
-TODO: replace the tree below with your real folders (you can generate it with `tree /F` on Windows).
 
 ```text
 Provider-API
@@ -72,7 +65,7 @@ Provider-API
 ## Getting Started
 
 ### Prerequisites
-- JDK (TODO: your version, for example 17 or 21)
+- JDK 
 - Maven 3.9+
 - Git
 - (Optional) [Allure commandline](https://allurereport.org/docs/install/) to open reports locally
@@ -83,8 +76,6 @@ git clone https://github.com/ashrafed/Provider-API.git
 cd Provider-API
 mvn clean install -DskipTests
 ```
-
-TODO: mention any base URL, token or environment variable the tests need. Never commit real passwords or API keys.
 
 ## Running the Tests
 
@@ -105,20 +96,16 @@ After a run, SHAFT writes the results to the `allure-results` folder. To open th
 allure serve allure-results
 ```
 
-TODO: add a screenshot of your Allure report here:
-
-![Allure report](docs/allure-report.png)
-
 ## Test Coverage
 
-TODO: list the areas you really cover, for example:
+
 
 - Authentication
 - Create / read / update / delete providers
 - Negative scenarios (invalid data, missing fields, unauthorized)
 - Response schema validation
 
-## Author
 
+## Author
 **Ashraf Ali**, Senior Test Automation Engineer
-LinkedIn: TODO (add your profile link)
+
