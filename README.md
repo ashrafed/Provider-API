@@ -2,7 +2,6 @@
 
 API test automation suite for the **Provider API**, built with **SHAFT Engine** (Java), organized with the **Page Object Model / service-object pattern** and reported with **Allure**.
 
-> Every section below marked with `TODO` needs your real details. Delete any line that does not match your project.
 
 ---
 
