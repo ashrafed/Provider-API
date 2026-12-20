@@ -39,7 +39,7 @@ TODO: add 1-2 sentences about what the Provider API does (for example: manages p
 | Allure Report | Test reporting |
 | TODO: JSON schema validation / data files | Add only what you really use |
 
-## Project Structure
+# Project Structure
 
 Screenshot of the structure as it appears in the IDE:
 
